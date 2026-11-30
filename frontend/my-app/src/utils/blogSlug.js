@@ -1,0 +1,1 @@
+export const getPostTitle = (post) => post?.title?.trim() || '';
